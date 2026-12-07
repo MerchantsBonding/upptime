@@ -1,7 +1,7 @@
 url: https://secure2.mbctestweb.com/up
-status: up
-code: 200
-responseTime: 3158
-lastUpdated: 2026-12-07T07:18:56.063Z
+status: down
+code: 503
+responseTime: 4081
+lastUpdated: 2026-12-07T07:47:41.437Z
 startTime: 2025-10-22T20:03:58.397Z
 generator: Upptime <https://github.com/upptime/upptime>
