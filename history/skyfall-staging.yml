@@ -1,7 +1,7 @@
 url: https://skyfall.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 48
-lastUpdated: 2026-12-17T18:09:45.755Z
+status: up
+code: 200
+responseTime: 133
+lastUpdated: 2026-12-17T18:15:44.974Z
 startTime: 2025-10-23T18:55:08.417Z
 generator: Upptime <https://github.com/upptime/upptime>
