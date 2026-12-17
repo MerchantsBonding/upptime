@@ -1,7 +1,7 @@
 url: https://beancounter.mbctestweb.com/up
-status: up
-code: 200
-responseTime: 127
-lastUpdated: 2026-12-17T14:19:47.496Z
+status: down
+code: 503
+responseTime: 58
+lastUpdated: 2026-12-17T18:07:18.918Z
 startTime: 2025-10-23T18:54:58.977Z
 generator: Upptime <https://github.com/upptime/upptime>
