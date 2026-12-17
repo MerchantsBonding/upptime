@@ -1,7 +1,7 @@
 url: https://event-history.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 189
-lastUpdated: 2026-12-17T14:12:35.555Z
+status: up
+code: 200
+responseTime: 114
+lastUpdated: 2026-12-17T14:19:48.799Z
 startTime: 2025-10-23T18:55:01.934Z
 generator: Upptime <https://github.com/upptime/upptime>
