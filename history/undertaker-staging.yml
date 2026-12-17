@@ -1,7 +1,7 @@
 url: https://underwriting.mbctestweb.com/up
-status: up
-code: 200
-responseTime: 331
-lastUpdated: 2026-12-16T23:03:50.717Z
+status: down
+code: 503
+responseTime: 177
+lastUpdated: 2026-12-17T14:14:42.110Z
 startTime: 2025-10-23T18:55:09.143Z
 generator: Upptime <https://github.com/upptime/upptime>
