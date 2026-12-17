@@ -1,7 +1,7 @@
 url: https://pay.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 90
-lastUpdated: 2026-12-17T18:09:18.986Z
+status: up
+code: 200
+responseTime: 172
+lastUpdated: 2026-12-17T18:15:44.116Z
 startTime: 2025-10-23T18:55:06.782Z
 generator: Upptime <https://github.com/upptime/upptime>
