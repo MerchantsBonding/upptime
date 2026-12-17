@@ -1,7 +1,7 @@
 url: https://headmaster.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 61
-lastUpdated: 2026-12-17T18:08:12.202Z
+status: up
+code: 200
+responseTime: 153
+lastUpdated: 2026-12-17T18:15:41.871Z
 startTime: 2025-10-23T18:55:02.675Z
 generator: Upptime <https://github.com/upptime/upptime>
