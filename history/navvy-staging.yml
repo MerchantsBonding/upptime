@@ -1,7 +1,7 @@
 url: https://navigator.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 127
-lastUpdated: 2026-12-17T18:09:05.583Z
+status: up
+code: 200
+responseTime: 121
+lastUpdated: 2026-12-17T18:15:43.649Z
 startTime: 2025-10-23T18:55:06.094Z
 generator: Upptime <https://github.com/upptime/upptime>
