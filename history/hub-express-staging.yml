@@ -1,7 +1,7 @@
 url: https://hubexpress.mbctestweb.com/up
-status: down
-code: 503
-responseTime: 79
-lastUpdated: 2026-12-17T18:08:38.870Z
+status: up
+code: 200
+responseTime: 147
+lastUpdated: 2026-12-17T18:15:42.769Z
 startTime: 2025-10-23T18:55:04.516Z
 generator: Upptime <https://github.com/upptime/upptime>
